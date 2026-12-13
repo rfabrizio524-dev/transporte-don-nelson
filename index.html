@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transporte Don Nelson · Transporte de cargas en todo el país</title>
+<meta name="description" content="Transporte de cargas en todo el país con semis bateas, vulcanos y semis refrigerados. Solicite una cotización.">
+<meta property="og:title" content="Transporte Don Nelson">
+<meta property="og:description" content="Transporte de cargas en todo el país. Semis bateas, vulcanos y semis refrigerados.">
+<meta property="og:image" content="logo-instagram.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;background:#F4F3F0;color:#141414;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto}
+.eyebrow{font-weight:600;font-size:12px;letter-spacing:.3em;color:#B3261E;margin:0}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,38px);line-height:1.15}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font-weight:600;font-size:14px;letter-spacing:.1em;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-rojo{background:#B3261E;color:#fff}.btn-rojo:hover{background:#8E1D17}
+.btn-linea{color:#F4F3F0;border-color:#5A5650}.btn-linea:hover{border-color:#F4F3F0}
+.btn-negro{background:#141414;color:#fff;min-height:44px;padding:0 20px;font-size:13px;letter-spacing:.12em}.btn-negro:hover{background:#B3261E}
+
+/* Encabezado */
+header{background:#fff;border-bottom:1px solid #DCD8D1;padding:0 24px;position:sticky;top:0;z-index:10}
+.head{min-height:84px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca img{width:42px;height:42px}
+.marca-nombre{display:block;font-stretch:125%;font-weight:800;font-size:19px;line-height:1}
+.marca-bajada{display:block;font-stretch:112%;font-weight:600;font-size:9px;letter-spacing:.3em;color:#5E5850;margin-top:4px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:28px}
+nav a.link{text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.14em}
+nav a.link:hover{color:#B3261E}
+@media (max-width:720px){nav a.link{display:none}}
+
+/* Portada */
+.hero{background:#141414;padding:96px 24px 104px}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:64px}
+.hero-texto{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.hero-eyebrow{display:flex;align-items:center;gap:14px;font-weight:600;font-size:12px;letter-spacing:.3em;color:#BDB8B0}
+.hero-eyebrow::before{content:"";width:40px;height:2px;background:#B3261E}
+.hero h1{font-size:clamp(38px,5.5vw,56px);line-height:1.08;color:#F4F3F0}
+.hero p{font-size:18px;line-height:1.65;color:#BDB8B0;max-width:500px}
+.botones{display:flex;flex-wrap:wrap;gap:14px;padding-top:8px}
+.hero-foto{flex:1 1 440px;min-width:0}
+
+/* Fotos: si la foto no está, se ve el símbolo */
+.foto{position:relative;width:100%;aspect-ratio:4/3;background:#E6E3DD url(logo-simbolo.svg) center/64px no-repeat;overflow:hidden}
+.foto.oscura{background-color:#262524;background-image:url(logo-simbolo-claro.svg);background-size:96px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Flota */
+.flota{background:#fff;padding:104px 24px}
+.flota .wrap{display:flex;flex-direction:column;gap:56px}
+.seccion-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;border-bottom:1px solid #DCD8D1;padding-bottom:32px}
+.seccion-head>div{display:flex;flex-direction:column;gap:16px}
+.seccion-head p{font-size:16px;line-height:1.6;color:#5E5850;max-width:380px}
+.unidades{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px}
+.unidad{display:flex;flex-direction:column;gap:20px}
+.unidad-texto{display:flex;flex-direction:column;gap:10px;border-top:2px solid #141414;padding-top:16px}
+.unidad h3{font-size:19px}
+.unidad p{font-size:15px;line-height:1.6;color:#4A4640}
+.unidad .mas{font-weight:600;font-size:13px;letter-spacing:.1em;color:#B3261E}
+.bloque-negro{width:100%;aspect-ratio:4/3;background:#141414;display:flex;align-items:center;justify-content:center}
+.bloque-negro img{width:72px;height:72px}
+
+/* Cobertura */
+.cobertura{padding:104px 24px}
+.cobertura .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:64px}
+.cob-texto{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.cob-texto p{font-size:17px;line-height:1.65;color:#4A4640}
+.cob-caja{flex:1 1 440px;min-width:0;background:#fff;border:1px solid #DCD8D1;padding:40px;display:flex;flex-direction:column;gap:22px}
+.cob-caja .rotulo{font-weight:600;font-size:12px;letter-spacing:.3em;color:#5E5850}
+.cob-caja .grande{font-weight:700;font-size:26px;line-height:1.3}
+
+/* Contacto */
+.contacto{background:#141414;padding:104px 24px;color:#F4F3F0}
+.contacto .wrap{display:flex;flex-wrap:wrap;gap:64px}
+.con-texto{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.con-texto .eyebrow{color:#E8A39D}
+.con-texto>p{font-size:17px;line-height:1.65;color:#BDB8B0}
+.datos{padding-top:8px}
+.dato{display:flex;flex-direction:column;gap:4px;border-top:1px solid #3A3835;padding:16px 0;font-size:16px}
+.dato:last-child{border-bottom:1px solid #3A3835}
+.dato span{font-size:11px;font-weight:600;letter-spacing:.24em;color:#8F8A82}
+.dato a{text-decoration:none}.dato a:hover{color:#E8A39D}
+form{flex:1.4 1 480px;min-width:0;background:#fff;color:#141414;padding:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+form label{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:12px;letter-spacing:.12em;color:#3A3631}
+form .ancho{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;letter-spacing:0;border:1px solid #BDB8B0;border-radius:0;padding:0 12px;background:#fff;color:#141414;height:46px}
+textarea{height:auto;padding:10px 12px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid #141414;outline-offset:0;border-color:#141414}
+form button{grid-column:1/-1}
+@media (max-width:520px){form,.cob-caja{padding:24px}}
+
+footer{background:#0B0B0B;border-top:2px solid #B3261E;padding:32px 24px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:13px;letter-spacing:.06em;color:#8F8A82}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a href="#inicio" class="marca" aria-label="Transporte Don Nelson, inicio">
+      <img src="logo-simbolo.svg" alt="">
+      <span><span class="marca-nombre">DON NELSON</span><span class="marca-bajada">TRANSPORTE Y LOGÍSTICA</span></span>
+    </a>
+    <nav aria-label="Principal">
+      <a class="link" href="#flota">FLOTA</a>
+      <a class="link" href="#cobertura">COBERTURA</a>
+      <a class="link" href="#contacto">CONTACTO</a>
+      <a class="btn btn-negro" href="#contacto">SOLICITAR COTIZACIÓN</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="hero">
+    <div class="wrap">
+      <div class="hero-texto">
+        <div class="hero-eyebrow">TRANSPORTE DE CARGAS</div>
+        <h1>Transporte de cargas en todo el país.</h1>
+        <p>Operamos semis bateas, vulcanos y semis refrigerados, con cobertura en todo el territorio nacional.</p>
+        <div class="botones">
+          <a class="btn btn-rojo" href="#contacto">SOLICITAR COTIZACIÓN</a>
+          <a class="btn btn-linea" href="#flota">CONOCER LA FLOTA</a>
+        </div>
+      </div>
+      <div class="hero-foto">
+        <div class="foto oscura"><img src="fotos/portada.jpg" alt="Camión de Transporte Don Nelson" onerror="this.remove()"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flota" class="flota">
+    <div class="wrap">
+      <div class="seccion-head">
+        <div>
+          <p class="eyebrow">01 — FLOTA</p>
+          <h2>Unidades para cada tipo de carga</h2>
+        </div>
+        <p>Contamos con equipos para cargas a granel, áridos y mercadería refrigerada.</p>
+      </div>
+      <div class="unidades">
+        <article class="unidad">
+          <div class="foto"><img src="fotos/batea.jpg" alt="Semi batea" loading="lazy" onerror="this.remove()"></div>
+          <div class="unidad-texto"><h3>Semis bateas</h3><p>Transporte de cereales, granos y cargas a granel.</p></div>
+        </article>
+        <article class="unidad">
+          <div class="foto"><img src="fotos/vulcano.jpg" alt="Vulcano" loading="lazy" onerror="this.remove()"></div>
+          <div class="unidad-texto"><h3>Vulcanos</h3><p>Transporte de áridos, piedra, arena y materiales con descarga por vuelco.</p></div>
+        </article>
+        <article class="unidad">
+          <div class="foto"><img src="fotos/refrigerado.jpg" alt="Semi refrigerado" loading="lazy" onerror="this.remove()"></div>
+          <div class="unidad-texto"><h3>Semis refrigerados</h3><p>Transporte de alimentos y mercadería que requiere cadena de frío.</p></div>
+        </article>
+        <article class="unidad">
+          <div class="bloque-negro"><img src="logo-simbolo-claro.svg" alt=""></div>
+          <div class="unidad-texto"><h3>Otras unidades</h3><p>Si su carga requiere otro tipo de equipo, consúltenos.</p><a class="mas" href="#contacto">REALIZAR UNA CONSULTA →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cobertura" class="cobertura">
+    <div class="wrap">
+      <div class="cob-texto">
+        <p class="eyebrow">02 — COBERTURA</p>
+        <h2>Cobertura en todo el territorio nacional</h2>
+        <p>Retiramos y entregamos cargas en cualquier punto del país. Indíquenos el origen y el destino para recibir una cotización.</p>
+      </div>
+      <div class="cob-caja">
+        <div class="rotulo">ALCANCE</div>
+        <div class="grande">Todo el territorio argentino, de punta a punta</div>
+        <svg width="100%" height="24" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><circle cx="8" cy="12" r="6" fill="#141414"/><path d="M20 12 H380" stroke="#BDB8B0" stroke-width="2" stroke-dasharray="10 8"/><circle cx="392" cy="12" r="6" fill="none" stroke="#B3261E" stroke-width="3"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <div class="wrap">
+      <div class="con-texto">
+        <p class="eyebrow">03 — CONTACTO</p>
+        <h2>Solicite una cotización</h2>
+        <p>Complete el formulario o comuníquese por correo electrónico.</p>
+        <div class="datos">
+          <div class="dato"><span>CORREO ELECTRÓNICO</span><a href="mailto:logisticadonnelson@gmail.com">logisticadonnelson@gmail.com</a></div>
+          <!-- Cuando tengan teléfono y dirección, quitar los signos de comentario de estas dos líneas y completar:
+          <div class="dato"><span>TELÉFONO / WHATSAPP</span><a href="https://wa.me/549XXXXXXXXXX">XXX XXX-XXXX</a></div>
+          <div class="dato"><span>DIRECCIÓN</span>Calle 123, Ciudad</div>
+          -->
+        </div>
+      </div>
+      <form action="https://formsubmit.co/logisticadonnelson@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Nueva solicitud de cotización - Web Don Nelson">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ancho">NOMBRE O EMPRESA<input type="text" name="Nombre o empresa" required autocomplete="organization"></label>
+        <label>CORREO ELECTRÓNICO<input type="email" name="email" required autocomplete="email"></label>
+        <label>TELÉFONO<input type="tel" name="Teléfono" required autocomplete="tel"></label>
+        <label>ORIGEN<input type="text" name="Origen" required></label>
+        <label>DESTINO<input type="text" name="Destino" required></label>
+        <label class="ancho">TIPO DE UNIDAD
+          <select name="Tipo de unidad">
+            <option>Semi batea</option><option>Vulcano</option><option>Semi refrigerado</option><option>Otra / a definir</option>
+          </select>
+        </label>
+        <label class="ancho">DESCRIPCIÓN DE LA CARGA<textarea name="Descripción de la carga" rows="4" required></textarea></label>
+        <button type="submit" class="btn btn-rojo">ENVIAR SOLICITUD</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Transporte Don Nelson</span>
+    <span>Transporte y logística · Todo el país</span>
+  </div>
+</footer>
+
+</body>
+</html>
